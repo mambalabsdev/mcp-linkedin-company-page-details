@@ -214,7 +214,7 @@ server.registerTool(
       "Read LinkedIn company pages as a logged out visitor sees them. Takes company URLs or slugs and returns one row per company with industry, size band, employees on LinkedIn, followers, website, headquarters, type, founded, specialties, About text, similar companies, and recent posts.",
     annotations: {
       title: "Get LinkedIn company details",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
