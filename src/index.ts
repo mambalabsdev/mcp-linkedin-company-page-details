@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Get LinkedIn company details",
     description:
-      "Read LinkedIn company pages as a logged out visitor sees them. Takes company URLs or slugs and returns one row per company with industry, size band, employees on LinkedIn, followers, website, headquarters, type, founded, specialties, About text, similar companies, and recent posts.",
+      "Read LinkedIn company pages as a logged out visitor sees them. Takes company URLs or slugs and returns one row per company with industry, size band, employees on LinkedIn, followers, website, headquarters, type, founded, specialties, About text, similar companies, and recent posts. With verify_website, it also checks whether the listed website still answers and lands on the same domain.",
     annotations: {
       title: "Get LinkedIn company details",
       readOnlyHint: false,
@@ -222,6 +222,7 @@ server.registerTool(
     inputSchema: {
       companies: z.array(z.string()).optional().describe("LinkedIn company page URLs (https://www.linkedin.com/company/stripe), or slugs (stripe). Showcase pages work too. Numeric company IDs are not readable without a login and come back as free rows. Each company is read once per run. From Clay, wrap a column in a one item list."),
       include_similar_pages: z.boolean().optional().describe("yes (default) adds the similar companies LinkedIn shows, as a JSON list. Free; no extra request."),
+      verify_website: z.boolean().optional().describe("Default false. Opens the website each company lists and adds website_resolves, website_status, website_final_url, website_domain, and website_domain_match. No extra charge."),
       include_recent_posts: z.boolean().optional().describe("yes (default) adds the recent posts the public page shows, as a JSON list of url, date, text, and likes. Free; no extra request."),
       max_companies: z.number().optional().describe("Optional. Read at most this many companies from the list. Default and maximum 5000."),
       max_charge_usd: z.number().optional().describe("Optional. The run stops before a charge that would pass this amount. Free rows are always returned."),

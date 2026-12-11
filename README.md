@@ -77,6 +77,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 |---|---|---|---|
 | `companies` | array | no | LinkedIn company page URLs (https://www.linkedin.com/company/stripe), or slugs (stripe). Showcase pages work too. Numeric company IDs are not readable without a login and come back as free rows. Each company is read once per run. From Clay, wrap a column in a one item list. |
 | `include_similar_pages` | boolean | no | yes (default) adds the similar companies LinkedIn shows, as a JSON list. Free; no extra request. |
+| `verify_website` | boolean | no | Default false. Opens the website each company lists and reports whether it answers, where it lands, and whether it lands on the same domain. No extra charge. |
 | `include_recent_posts` | boolean | no | yes (default) adds the recent posts the public page shows, as a JSON list of url, date, text, and likes. Free; no extra request. |
 | `max_companies` | number | no | Optional. Read at most this many companies from the list. Default and maximum 5000. |
 | `max_charge_usd` | number | no | Optional. The run stops before a charge that would pass this amount. Free rows are always returned. |
