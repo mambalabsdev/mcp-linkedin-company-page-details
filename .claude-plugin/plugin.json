@@ -1,7 +1,7 @@
 {
   "name": "mamba-linkedin-company-page-details",
   "displayName": "LinkedIn Company Page Details",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server for LinkedIn Company Page Details: company size, industry, website, and followers from public LinkedIn pages.",
   "author": {
     "name": "Mamba Labs",
@@ -41,7 +41,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-linkedin-company-page-details@1.0.4"
+        "@mambalabsdev/mcp-linkedin-company-page-details@1.0.6"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
